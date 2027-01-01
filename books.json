@@ -218,5 +218,27 @@
     "archive_identifier": "doc-20270101155611333640",
     "archive_url": "https://archive.org/download/doc-20270101155611333640/20270101155611333640.pdf",
     "uploaded_at": "2027-01-01T15:57:00+0000"
+  },
+  "341": {
+    "id": "341",
+    "file_name": "TSS-067_Tantrasamuchchaya_of_Narayana_-_Part_1_-_TG_Sastri_1919.pdf",
+    "file_path": "root/TSS-067_Tantrasamuchchaya_of_Narayana_-_Part_1_-_TG_Sastri_1919.pdf",
+    "title": "",
+    "publisher": "",
+    "language": "",
+    "file_size": "",
+    "file_size_text": "4/5/2013",
+    "page_count": "",
+    "extraction_status": "info_only",
+    "extraction_date": "2025-12-05T20:58:43.597906",
+    "created_at": "2025-12-05 15:28:43",
+    "updated_at": "2025-12-05 15:28:43",
+    "original_bytes": 22388465,
+    "final_bytes": 16673002,
+    "compressed": true,
+    "pages": 314,
+    "archive_identifier": "doc-20270101155843718874",
+    "archive_url": "https://archive.org/download/doc-20270101155843718874/20270101155843718874.pdf",
+    "uploaded_at": "2027-01-01T16:00:52+0000"
   }
 }
