@@ -20,5 +20,27 @@
     "archive_identifier": "doc-20270101150507935774",
     "archive_url": "https://archive.org/download/doc-20270101150507935774/20270101150507935774.pdf",
     "uploaded_at": "2027-01-01T15:07:05+0000"
+  },
+  "31": {
+    "id": "31",
+    "file_name": "106621868-Pramana-Samuccaya-Edited-and-Restored-Into-Sanskrit-Mysore-1930-600dpi-lossy.pdf",
+    "file_path": "root/106621868-Pramana-Samuccaya-Edited-and-Restored-Into-Sanskrit-Mysore-1930-600dpi-lossy.pdf",
+    "title": "",
+    "publisher": "",
+    "language": "",
+    "file_size": "",
+    "file_size_text": "11/27/2015",
+    "page_count": "",
+    "extraction_status": "info_only",
+    "extraction_date": "2025-12-05T20:38:14.262744",
+    "created_at": "2025-12-05 15:08:14",
+    "updated_at": "2025-12-05 15:08:14",
+    "original_bytes": 3613685,
+    "final_bytes": 3613685,
+    "compressed": false,
+    "pages": 141,
+    "archive_identifier": "doc-20270101154819185321",
+    "archive_url": "https://archive.org/download/doc-20270101154819185321/20270101154819185321.pdf",
+    "uploaded_at": "2027-01-01T15:48:41+0000"
   }
 }
