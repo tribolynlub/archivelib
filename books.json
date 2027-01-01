@@ -262,5 +262,27 @@
     "archive_identifier": "doc-20270101160102907536",
     "archive_url": "https://archive.org/download/doc-20270101160102907536/20270101160102907536.pdf",
     "uploaded_at": "2027-01-01T16:01:29+0000"
+  },
+  "343": {
+    "id": "343",
+    "file_name": "TSS-069_Isanasivagurudeva_Paddhati_Vol._1_-_TG_Sastri_1920.pdf",
+    "file_path": "root/TSS-069_Isanasivagurudeva_Paddhati_Vol._1_-_TG_Sastri_1920.pdf",
+    "title": "",
+    "publisher": "",
+    "language": "",
+    "file_size": "",
+    "file_size_text": "4/5/2013",
+    "page_count": "",
+    "extraction_status": "info_only",
+    "extraction_date": "2025-12-05T20:58:49.851493",
+    "created_at": "2025-12-05 15:28:49",
+    "updated_at": "2025-12-05 15:28:49",
+    "original_bytes": 8740056,
+    "final_bytes": 8740056,
+    "compressed": false,
+    "pages": 162,
+    "archive_identifier": "doc-20270101160141002952",
+    "archive_url": "https://archive.org/download/doc-20270101160141002952/20270101160141002952.pdf",
+    "uploaded_at": "2027-01-01T16:03:05+0000"
   }
 }
