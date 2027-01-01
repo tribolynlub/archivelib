@@ -42,5 +42,27 @@
     "archive_identifier": "doc-20270101154819185321",
     "archive_url": "https://archive.org/download/doc-20270101154819185321/20270101154819185321.pdf",
     "uploaded_at": "2027-01-01T15:48:41+0000"
+  },
+  "89": {
+    "id": "89",
+    "file_name": "ASS_001_Ganesa_Atharvasirsham_Sabhashyam_-_Vamansastri_Islampurkar_1889.pdf",
+    "file_path": "root/ASS_001_Ganesa_Atharvasirsham_Sabhashyam_-_Vamansastri_Islampurkar_1889.pdf",
+    "title": "",
+    "publisher": "",
+    "language": "",
+    "file_size": "",
+    "file_size_text": "5/5/2013",
+    "page_count": "",
+    "extraction_status": "info_only",
+    "extraction_date": "2025-12-05T20:41:15.865649",
+    "created_at": "2025-12-05 15:11:15",
+    "updated_at": "2025-12-05 15:11:15",
+    "original_bytes": 2569453,
+    "final_bytes": 2569453,
+    "compressed": false,
+    "pages": 32,
+    "archive_identifier": "doc-20270101154850533068",
+    "archive_url": "https://archive.org/download/doc-20270101154850533068/20270101154850533068.pdf",
+    "uploaded_at": "2027-01-01T15:49:18+0000"
   }
 }
